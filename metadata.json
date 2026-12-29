@@ -1,0 +1,6 @@
+{
+  "name": "CAP10 Driver",
+  "description": "All-in-one commercial driver platform with multi-category rides, one-tap SOS safety alerts, KYC onboarding, instant payouts, welfare tiers, and community events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">CAP10 Driver</string>
+    <string name="brand_cap10">CAP10</string>
+    <string name="brand_driver">DRIVER</string>
+    <string name="nav_rides">Rides</string>
+    <string name="nav_safety">Safety</string>
+    <string name="nav_earnings">Earnings</string>
+    <string name="nav_welfare">Welfare</string>
+    <string name="nav_events">Events</string>
+    <string name="sos_button_label">SOS</string>
+    <string name="sos_trigger_title">One-Tap Emergency SOS</string>
+    <string name="sos_trigger_subtitle">Alerts control room, 112 &amp; nearby CAP10 drivers within 3 km instantly</string>
+    <string name="status_online">ONLINE</string>
+    <string name="status_offline">OFFLINE</string>
+    <string name="duty_go_online">Go Online</string>
+    <string name="duty_go_offline">Go Offline</string>
+    <string name="cd_driver_avatar">Driver profile photo</string>
+    <string name="cd_sos_trigger">Trigger emergency SOS alert</string>
+    <string name="cd_community_banner">CAP10 annual community summit banner</string>
+    <string name="cd_gold_tier_bg">Gold welfare tier background</string>
+</resources>
